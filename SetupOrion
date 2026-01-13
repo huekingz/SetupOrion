@@ -4186,7 +4186,7 @@ services:
     command: -H tcp://tasks.agent:9001 --tlsskipverify
 
     volumes:
-      - portainer_data:/data
+      - /mnt/HC_Volume_104385831/docker-data/portainer_data:/data
 
     networks:
       - $nome_rede_interna ## Nome da rede interna
@@ -4208,10 +4208,10 @@ services:
 
 ## --------------------------- ORION --------------------------- ##
 
-volumes:
-  portainer_data:
-    external: true
-    name: portainer_data
+#volumes:
+#  portainer_data:
+#    external: true
+#    name: portainer_data
 
 networks:
   $nome_rede_interna: ## Nome da rede interna
@@ -4407,7 +4407,7 @@ services:
       -c timezone=America/Sao_Paulo
 
     volumes:
-      - postgres_data:/var/lib/postgresql/data
+      - /mnt/HC_Volume_104385831/docker-data/postgres_data:/var/lib/postgresql/data
 
     networks:
       - $nome_rede_interna ## Nome da rede interna
@@ -4436,10 +4436,10 @@ services:
 
 ## --------------------------- ORION --------------------------- ##
 
-volumes:
-  postgres_data:
-    external: true
-    name: postgres_data
+#volumes:
+#  postgres_data:
+#    external: true
+#    name: postgres_data
 
 networks:
   $nome_rede_interna: ## Nome da rede interna
@@ -4545,7 +4545,7 @@ services:
       -c timezone=America/Sao_Paulo
 
     volumes:
-      - postgres${1:+_$1}_data:/var/lib/postgresql/data
+      - /mnt/HC_Volume_104385831/docker-data/postgres${1:+_$1}_data:/var/lib/postgresql/data
 
     networks:
       - $nome_rede_interna ## Nome da rede interna
@@ -4574,10 +4574,10 @@ services:
 
 ## --------------------------- ORION --------------------------- ##
 
-volumes:
-  postgres${1:+_$1}_data:
-    external: true
-    name: postgres${1:+_$1}_data
+#volumes:
+#  postgres${1:+_$1}_data:
+#    external: true
+#    name: postgres${1:+_$1}_data
 
 networks:
   $nome_rede_interna: ## Nome da rede interna
@@ -4690,7 +4690,7 @@ services:
       -c timezone=America/Sao_Paulo
 
     volumes:
-      - pgvector:/var/lib/postgresql/data
+      - /mnt/HC_Volume_104385831/docker-data/pgvector:/var/lib/postgresql/data
 
     networks:
       - $nome_rede_interna ## Nome da rede interna
@@ -4719,10 +4719,10 @@ services:
 
 ## --------------------------- ORION --------------------------- ##
 
-volumes:
-  pgvector:
-    external: true
-    name: pgvector
+#volumes:
+#  pgvector:
+#    external: true
+#    name: pgvector
 
 networks:
   $nome_rede_interna: ## Nome da rede interna
@@ -4830,7 +4830,7 @@ services:
       -c timezone=America/Sao_Paulo
 
     volumes:
-      - pgvector${1:+_$1}:/var/lib/postgresql/data
+      - /mnt/HC_Volume_104385831/docker-data/pgvector${1:+_$1}:/var/lib/postgresql/data
 
     networks:
       - $nome_rede_interna ## Nome da rede interna
@@ -4859,10 +4859,10 @@ services:
 
 ## --------------------------- ORION --------------------------- ##
 
-volumes:
-  pgvector${1:+_$1}:
-    external: true
-    name: pgvector${1:+_$1}
+#volumes:
+#  pgvector${1:+_$1}:
+#    external: true
+#    name: pgvector${1:+_$1}
 
 networks:
   $nome_rede_interna: ## Nome da rede interna
